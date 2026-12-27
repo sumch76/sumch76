@@ -1,31 +1,45 @@
-<h1 align="center">Hi 👋, I'm Sumit Chaubey</h1>
-<h3 align="center">A passionate frontend developer</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-night.svg">
+  <img src="assets/header-day.svg" width="100%" alt="A bus climbing a hill road below snow peaks, past a milestone that reads NH 76, Sumit in Hindi, 0 km. Title: Sumit Chaubey, full-stack developer from the hills of Uttarakhand.">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sumch76&label=Profile%20views&color=0e75b6&style=flat" alt="sumch76" /> </p>
+I build web products end to end at Technogetic: React in front, Node behind, and lately a language model somewhere in the middle. I also run releases, talk to clients directly and mentor our juniors and interns.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sumch76" alt="sumch76" /></a> </p>
+### What I've been building at work
 
-- 🔭 I’m currently **looking for Entry level job**
+- **A support assistant for therapists**, inside a tele-rehabilitation platform. It answers from our own documentation using RAG on Postgres. On the same platform I built hand-gesture controls with MediaPipe.
+- **A finance chatbot that turns plain questions into SQL**, built with LangGraph. It kept inventing date ranges, so I moved date handling out of the model and into ordinary code, then added a step that validates every query.
 
-- 🌱 I’m currently learning **React.js and backend**
+The second one taught me my favourite rule: if plain code can decide it, don't ask the model.
 
-- 👨‍💻 All of my projects are available at this [portfolio](https://portfolio-sumit-chaubeys-projects.vercel.app/)
+### Code you can open
 
-- 📫 How to reach me **sumitchaubey76@gmail.com**
+**SearchDev** ([frontend](https://github.com/sumch76/SearchDev_Frontend), [backend](https://github.com/sumch76/SearchDev))<br>
+Tinder for developers. Browse profiles, send a request, chat live once you connect.<br>
+<sub>React, Redux Toolkit, Express, MongoDB, Socket.IO</sub>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+**[Dev-Compiler](https://github.com/sumch76/Dev-Compiler)**<br>
+Write HTML, CSS and JavaScript in the browser, see it run, share it with a link.<br>
+<sub>React, TypeScript, Express, MongoDB</sub>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,mysql,html,css,sass,tailwind,postman,js,typescript,react,redux,vite,babel,webpack,nodejs,npm,express,mongodb,firebase,git,vercel,vscode&perline=7" />
-  </a>
-</p>
+**[BhojanBliss](https://github.com/sumch76/A-Food-App-BhojanBliss)**<br>
+A food ordering app that runs on live restaurant and menu data.<br>
+<sub>React, Redux Toolkit, Tailwind</sub>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sumch76&show_icons=true&locale=en&layout=compact" alt="sumch76" /></p>
+### The road so far
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sumch76&show_icons=true&locale=en" alt="sumch76" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/route-night.svg">
+  <img src="assets/route-day.svg" width="100%" alt="Four milestones along a road. 2021: B.Sc., Kumaun University. 2024: MCA, Graphic Era Hill University. 2025: full stack, Technogetic. Now: GenAI, RAG and agents.">
+</picture>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sumch76&" alt="sumch76" /></p>
+### In the toolbox
+
+**Every day** · JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express, MongoDB, Tailwind<br>
+**For the AI work** · LangGraph, RAG pipelines, Postgres, MediaPipe, n8n<br>
+**For shipping it** · Docker, Nginx, Azure, Vercel, Git
+
+### Say hello
+
+[sumitchaubey76@gmail.com](mailto:sumitchaubey76@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sumitchaubey76) · [Portfolio](https://portfolio-sumit-chaubeys-projects.vercel.app/)
+
