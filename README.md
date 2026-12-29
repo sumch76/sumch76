@@ -15,7 +15,7 @@ I build web products end to end at Technogetic: React in front, Node behind, and
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/route-night.svg">
-  <img src="assets/route-day.svg" width="100%" alt="Four milestones along a road. 2021: B.Sc., Kumaun University. 2024: MCA, Graphic Era Hill University. 2025: full stack, Technogetic. Now: GenAI, RAG and agents.">
+  <img src="assets/route-day.svg" width="100%" alt="A motorbike and an e-rickshaw drive past four milestones. 2021: B.Sc., Kumaun University. 2024: MCA, Graphic Era Hill University. 2025: full stack, Technogetic. Now: GenAI, RAG and agents.">
 </picture>
 
 ### Signs on the way
